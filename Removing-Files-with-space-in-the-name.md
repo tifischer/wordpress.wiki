@@ -7,3 +7,6 @@ Rewrite c31065a01f54a87ba2d08495d1a674f763d19cb4 (1/3)/Library/Developer/Command
 tree filter failed: rm -f ./wp-content/plugins/codecanyon-2751380-slider-revolution-responsive-wordpress-plugin\ (1).zip
 
 Tried ignoring the file did not help
+
+Escaped space and parenthesis, this worked finally:
+git filter-branch -f --tree-filter 'rm -f ./wp-content/plugins/codecanyon-2751380-slider-revolution-responsive-wordpress-plugin\ \(1\).zip'
