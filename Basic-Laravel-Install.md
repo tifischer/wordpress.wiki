@@ -16,6 +16,9 @@ Starting from scratch...with all distribution code
 >composer create-project laravel/laravel your-project-name --prefer-dist
 
 Exisiting
+install local LAMP http://jason.pureconcepts.net/2014/11/install-apache-php-mysql-mac-os-x-yosemite/
+
+Add websites to /Library/WebServer/Documents/
 
 Apache
 
