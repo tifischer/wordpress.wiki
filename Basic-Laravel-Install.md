@@ -12,6 +12,11 @@ Make sure to place the ~/.composer/vendor/bin directory in your PATH so the lara
 laravel new command will create a fresh Laravel installation in the directory you specify
 ex. >laravel new blog
 
+Starting from scratch...with all distribution code
+>composer create-project laravel/laravel your-project-name --prefer-dist
+
+Exisiting
+
 Apache
 
 The framework ships with a public/.htaccess file that is used to allow URLs without index.php. If you use Apache to serve your Laravel application, be sure to enable the mod_rewrite module.
