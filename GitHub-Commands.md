@@ -17,9 +17,13 @@ This command takes a remote name and a repository URL, which in your case is htt
 git remote add origin https://github.com/try-git/try_git.git
 
 https://git-scm.com/book/en/v2
+
 http://rogerdudler.github.io/git-guide/
+
 https://www.sitepoint.com/git-for-beginners/
+
 http://stackoverflow.com/questions/315911/git-for-beginners-the-definitive-practical-guide
+
 http://readwrite.com/2013/10/02/github-for-beginners-part-2/
 
 https://help.github.com/
