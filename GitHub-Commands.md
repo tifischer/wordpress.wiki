@@ -16,6 +16,8 @@ git log
 This command takes a remote name and a repository URL, which in your case is https://github.com/try-git/try_git.git.
 git remote add origin https://github.com/try-git/try_git.git
 
+Reading Resources:
+
 https://git-scm.com/book/en/v2
 
 http://rogerdudler.github.io/git-guide/
